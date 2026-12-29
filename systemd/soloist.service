@@ -1,0 +1,12 @@
+[Unit]
+Description=Spotify Soloist, started on demand by the quick panel
+# Stop at logout and follow the sound server, so it never keeps a dead audio connection.
+PartOf=graphical-session.target pipewire-pulse.service
+After=pipewire-pulse.service
+
+[Service]
+ExecStart=%h/.local/bin/soloist --device-name "Quick Panel" --ws 127.0.0.1:0 --initial-volume 100 --volume-normalization off
+Restart=on-failure
+RestartSec=5
+# 10 means the build has expired: run update.sh
+RestartPreventExitStatus=10

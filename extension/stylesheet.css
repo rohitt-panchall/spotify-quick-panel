@@ -1,0 +1,12 @@
+.spotify-quick { spacing: 6px; }
+.spotify-quick-row { spacing: 6px; }
+.spotify-quick-result { padding: 6px 12px; border-radius: 12px; }
+.spotify-quick-result:hover, .spotify-quick-result:focus { background-color: rgba(128, 128, 128, 0.25); }
+.spotify-quick-sub { font-size: 0.85em; color: rgba(160, 160, 160, 1); }
+.spotify-quick-now { spacing: 10px; }
+.spotify-quick-list { max-height: 210px; }
+.spotify-quick-heading { padding: 0 12px; }
+.spotify-quick-top { padding: 0 4px; border-radius: 99px; } .spotify-quick-top:hover { background-color: rgba(255,255,255,0.2); }
+.spotify-quick-bars { height: 16px; spacing: 2px; margin: 0 4px; }
+.spotify-quick-bar { width: 3px; height: 2px; border-radius: 1px; background-color: white; }
+.spotify-quick-marquee { font-family: monospace; width: 3.2em; margin: 0 4px; }

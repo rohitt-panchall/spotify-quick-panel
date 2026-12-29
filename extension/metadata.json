@@ -1,0 +1,6 @@
+{
+  "uuid": "spotify-quick@local",
+  "name": "Spotify Quick Search",
+  "description": "Search and control Spotify from Quick Settings",
+  "shell-version": ["50"]
+}
