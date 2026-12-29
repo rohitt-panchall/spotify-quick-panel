@@ -41,3 +41,7 @@ Keys are stored only on your computer. Never commit them.
 - Soloist's local control socket has no password, so other software on your computer could control playback while it runs.
 - The animated bars are decoration and do not follow the sound.
 - This project is not affiliated with Spotify.
+
+## License
+
+[MIT](LICENSE). This covers the code in this repository, not Spotify Soloist or Spotify content.
